@@ -1,0 +1,15 @@
+research_task:
+  description: >
+    Conduct food research for {place}
+    Make sure you find not so well known food joints
+    the current year is {current_year}.
+  expected_output: >
+    A list with best cusines to explore
+  agent: food_researcher
+
+reporting_task:
+  description: >
+    Review the context you got and create an itenerary for the mentioned number of days
+  expected_output: >
+    A fully fledged trip itenerary with things to do and food to try out
+  agent: itinerary_researcher
